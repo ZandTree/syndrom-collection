@@ -5,10 +5,10 @@ cardiac arrest: VF or pulsless VT
 1. сначала ессно ручками: chest compressions 30:2
 2. unsynchronised DC shock 200J Biphasic 
 
-3. adrenaline 1 mg i.v every 3-5 min 
+3. adrenaline 1 mg i.v every 3-5 min (check it )
 
 вот здесь check it 
-4. amiodarone 300mg i.v. bolus (флакон 150 мг в 3 мл, ИЛИ  50 мг на 1 мл )
+4. amiodarone 300mg i.v.(или внутрикостно) bolus (флакон 150 мг в 3 мл, ИЛИ  50 мг на 1 мл )
 go on .... хе-хе, т.е это 6 МЛ болюсом? 
 check 
 здесь дискуссия о новом (?) составе флакона с амиодароном с эмульгатором (пенистое и вязкое)

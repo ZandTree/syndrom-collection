@@ -49,6 +49,9 @@ pearls: flutter vs afib (afib легче возвращается после к�
 in ./orthostat/lymphoma.txt c Hx renal Tx 
 ОРТО как причина (случай с лимфомой у поца с почечным трансплантатом) 
 
+-- ./lungs/PE/outlet-Sd.txt (дискобол докидался до РЕ)
+
+
 ------------------ refelx folder ---------------------
 -- ./reflex/eagle_sd.txt 
 syncope при обезыствелении связки от стилоидного отростка у йогини

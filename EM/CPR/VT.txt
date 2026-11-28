@@ -1,0 +1,43 @@
+https://www.youtube.com/watch?v=UYfFa-gclZU&t=3691s 
+общее время реанимации (до носилок и утравления в госпиталь = 24 минут)
+случай в Gamma, сотрудник пожилого возраста падает на пол.
+
+no ACS, однако упорная VT (check) - monomorfic ventricular tachy 
+В результате ему делают CPR, наседая сверху и в странном римте.
+
+Скорая приезжает только через 10 минут.
+Но и её действия - продолжительны: насколько раз шок дефиблиллятором, но сердце не синхронизируется. 
+На 4 минуты с момента приезда EMT MFR inserts pt ET (iGel supra-glottic airway);
+control via ALS wave form capnogragy - confirms airway placement
+выдерживают пери-шок паузу - 3 секунды. в эти 3 секунды возвращаются к ручной CPR (pt c ET;
+
+---------- 3 min ---------------------------
+ventilator reports intermittent strong spont breath
+
+
+----------- 4 min --------------------------------
+i.v established 
+
+ds - monomorfic ventricular tachy 
+После  #4 дефибриляции возрастает ET CO2 , CPR останавливают для pulse check
+
+
+------------ 14 min c момента звонка в скорую; 5 min ALS EMS ---------
+epinephrin 1 mg i.v. (anaph dose по сути)
+
+----------------- 6 min ALS EMS --------------------------------------
+cross-check for lidocaine: 100 mg i.v. ()
+
+На 10 минуте после EMS CPR появляется пульс и поц перекладывается на носилки 
+и начинается post-resuscitation care bundle (10 min)
+
+-- vitals with S pO2 
+-- 12 - lead EKG 
+-- SysBP (SBP) > 120 mm Hg
+  -- fluids 
+  -- push-dose epi (1:100 000) = 10 μg/ml (гововишь сам из кардио кассеты 10 000) см аллергию images 
+-- O2 + ventilation:
+   -- PO2 > 94% avoid hyperventilation (>100%)
+-- (re)secure airways     
+-- sedation as needed 
+
