@@ -1,0 +1,10 @@
+normal SA (sinus rythm):
+-- P wave before every QRS 
+-- rate 60 - 100
+-- normal P-wave morphology (+ in 2,3,aVF)
+
+AV node (junctional rythm):
+-- P wave before every QRS 
+-- rate 40 - 60
+-- absent, inverted or retrograde P-waves in 2,3,aVF
+-- if His intact |=> normal width QRS
