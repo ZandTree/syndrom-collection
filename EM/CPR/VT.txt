@@ -1,4 +1,7 @@
 https://www.youtube.com/watch?v=UYfFa-gclZU&t=3691s 
+
+High Performance CPR - reel emergency Episode 14 
+
 общее время реанимации (до носилок и утравления в госпиталь = 24 минут)
 случай в Gamma, сотрудник пожилого возраста падает на пол.
 
@@ -9,7 +12,7 @@ no ACS, однако упорная VT (check) - monomorfic ventricular tachy
 Но и её действия - продолжительны: насколько раз шок дефиблиллятором, но сердце не синхронизируется. 
 На 4 минуты с момента приезда EMT MFR inserts pt ET (iGel supra-glottic airway);
 control via ALS wave form capnogragy - confirms airway placement
-выдерживают пери-шок паузу - 3 секунды. в эти 3 секунды возвращаются к ручной CPR (pt c ET;
+выдерживают пери-шок паузу - 3 секунды. в эти 3 секунды возвращаются к ручной CPR (pt c ET);
 
 ---------- 3 min ---------------------------
 ventilator reports intermittent strong spont breath
@@ -35,7 +38,9 @@ cross-check for lidocaine: 100 mg i.v. ()
 -- 12 - lead EKG 
 -- SysBP (SBP) > 120 mm Hg
   -- fluids 
-  -- push-dose epi (1:100 000) = 10 μg/ml (гововишь сам из кардио кассеты 10 000) см аллергию images 
+  -- push-dose epi (1:100 000) = 10 μg/ml 
+    (готовишь сама из кардио кассеты 10.000 = 0.1 мг/ml, разбавив её в 10 раз) 
+    см аллергию images 
 -- O2 + ventilation:
    -- PO2 > 94% avoid hyperventilation (>100%)
 -- (re)secure airways     
