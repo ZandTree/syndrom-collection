@@ -1,0 +1,3 @@
+BNP < 120
+trop < 0.02
+lactic acid < 2.2 
