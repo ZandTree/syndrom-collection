@@ -1,5 +1,23 @@
-Seizure Emergency? Choose the benzodiazepine based on onset and duration:
-дети в разделе ./EM/child/unresponsive.txt
-🔹 Midazolam: 🚀 Quick on, quick off (Onset: 1-2 min, Duration: 30 min).
-🔹 Diazepam: ⚡ Quick on, medium off (Onset: 1-2 min, Duration: 1 hr).
-🔹 Lorazepam: ⚖️ Medium on, long off (Onset: 5-10 min, Duration: 2-6 hrs).
+================= Seizure Emergency ========================================
+статус
+--------- benzo's onset and duration ---
+see also дети в разделе ./EM/child/unresponsive.txt
+🔹 Midazolam: 10 mg IM
+              quick on, quick off (Onset: 1-2 min, Duration: 30 min).
+🔹 Diazepam: i.v. 0.15-0.2mg/kg, max 10 mg 
+             quick on, medium off (Onset: 1-2 min, Duration: 1 hr).
+🔹 Lorazepam max 4 mg: medium on, long off (Onset: 5-10 min, Duration: 2-6 hrs)
+   lora (0.1 mg/kg,max 4 mg; repeat once)
+
+   --------------- second choice - if epi goes on > 20 min -------------------------
+check - только после 20 min продолжающихся судорг начни анти-эпи
+все три одинаковы по купированию судорг, но ориентируйся на pt (беременность)
+-- levetirecetam 60 mg/kg i.v. (max 4.5 gr)
+-- fosphenitoin 20mg PE/kg i.v. (max 1.5 gr) - нужна ЭКГ и ВР мониторинг
+-- valproate 40 mg/kg (max 3 gr) - нельзя беременным 
+
+----------- судорги продолжаются? ----------------------------------------------
+
+-- интубируй 
+-- мидазолам \ пропофол \ барбитураты
+Midazolam i.v = здесь доза при бои: 50 mg in 50 ml N/S as 1-7 ml/H check

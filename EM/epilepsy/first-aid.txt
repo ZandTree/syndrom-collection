@@ -1,5 +1,7 @@
-Status epilepticus (see image ./status.jpg)
-see ./EM/child status (Midazolam intranasal)
+See also:
+-- Status epilepticus  - see image ./status.jpg
+-- Child status        - see ./EM/child/unresponsive/epi-in-shop.txt
+                              status (Midazolam intranasal)
 
 Отв: ессно об эпилепсии, однако есть и другие поводы: 
 - травма - человека ударили по голове 
@@ -34,17 +36,40 @@ ABCD
 - 
 - lab на всё (инфекции, электролиты, глюкозу, мочевину,кальций, магензия)
 
-Seizure Emergency? Choose the benzodiazepine based on onset and duration:
+------------Benzo's first onset and duration --------------------------
+условния "поля" - у больного статус
+! начни с О2 и БЕНЗО, только потом анти-эпи 
+let op: доза должна быть высокой, из-за неадекватно низко могут быть проблемы (check)
+If нет в\в доступа, начни с в\м мидазолама.
 
-🔹 Midazolam: 🚀 Quick on, quick off (Onset: 1-2 min, Duration: 30 min).
-🔹 Diazepam: ⚡ Quick on, medium off (Onset: 1-2 min, Duration: 1 hr).
-🔹 Lorazepam: ⚖️ Medium on, long off (Onset: 5-10 min, Duration: 2-6 hrs).
+-- Midazolam: 10 mg IM -> Quick on, quick off (Onset: 1-2 min, Duration: 30 min)
+               
+-- Diazepam:  i.v. 0.15-0.2mg/kg, max 10 mg -> Quick on, medium off (Onset: 1-2 min, Duration: 1 hr)
 
---------------- second choice - if epi goes on -----------------------------------------
+-- Lorazepam: i.v. 0.1 mg/kg (max 4 mg) repeat once -> Medium on, 
+                                                       long off 
+                                                      (Onset: 5-10 min, Duration: 2-6 hrs)
+              
 
-levetirecetam 60 mg/kg i.v. (max 4.5 gr)
--- fosphenitoin 20mg PE/kg i.v. (max 1.5 gr)
--- valproate 40 mg/kg (max 3 gr)
+--------------- second choice - if epi goes on > 20 min -------------------------
+check - только после 20 min продолжающихся судорг начни анти-эпи
+все три одинаковы по купированию судорг, но ориентируйся на pt (беременность)
+-- levetirecetam 60 mg/kg i.v. (max 4.5 gr)
+-- fosphenitoin 20mg PE/kg i.v. (max 1.5 gr) - нужна ЭКГ и ВР мониторинг
+-- valproate 40 mg/kg (max 3 gr) - нельзя беременным 
+
+----------- судорги продолжаются? ----------------------------------------------
+
+-- интубируй 
+-- мидазолам \ пропофол \ барбитураты
+
+Поц закончил (визуально) судорги, но не "посыпается". Что делать?
+Отв:
+Некоторые поца пребывают после видимых судорог в persistent altered mental status (AMS), пребывая
+в состянии non-convulsive status.
+Нужно в случае продолжающейся сомноленции делать ЭЭГ.
+
+
 
 Q: О чём мы думаем при виде судорог?
 Это provoked or un-provoked epi?
