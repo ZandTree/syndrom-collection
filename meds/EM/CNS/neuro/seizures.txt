@@ -12,9 +12,9 @@ see also дети в разделе ./EM/child/unresponsive.txt
    --------------- second choice - if epi goes on > 20 min -------------------------
 check - только после 20 min продолжающихся судорг начни анти-эпи
 все три одинаковы по купированию судорг, но ориентируйся на pt (беременность)
--- levetirecetam 60 mg/kg i.v. (max 4.5 gr)
--- fosphenitoin 20mg PE/kg i.v. (max 1.5 gr) - нужна ЭКГ и ВР мониторинг
 -- valproate 40 mg/kg (max 3 gr) - нельзя беременным 
+-- levetirecetam 60 mg/kg i.v. (max 4.5 gr) - модулятор выделения везикулами (SV2A) 
+-- fosphenitoin 20mg PE/kg i.v. (max 1.5 gr) - нужна ЭКГ и ВР мониторинг (block Na channels)
 
 ----------- судорги продолжаются? ----------------------------------------------
 
