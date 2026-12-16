@@ -1,0 +1,9 @@
+Серия - частые случаи в ER 
+
+LOC and T-LOC
+-- LOC vs T-LOC 
+-- MIST vs SCAN (sugar, CT-scan, ABG, naloxone)
+   acute vs super-acute
+
+Здесь собраны случаи с временной или долгой потерей сознания.
+Мнемоники  MIST vs SCAN (sugar, CT-scan, ABG, naloxone) должны критически переосмысливаться в зависимости от локализации и мощности мед услуг
