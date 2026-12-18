@@ -1,0 +1,56 @@
+https://www.youtube.com/watch?v=uM5-owyA7Us&list=PL5y5chCwiBxHl8pVVc5fclLb0qbdzSN99&index=3 
+
+B&B 
+---------- Severe Cough & Difficulty Breathing ------------
+
+spoiler: M from India with TBC and massive pleural effusion;
+правое лёгкое поджато массивным выпотом 
+интересно, что до почтенно возраста поца ничего не беспокоило
+нет в презентации B-symptoms 
+
+pearl: проработана тема пирамиды одышки - острое начало = лёгкие 
+упомянуты злокачественности и ауто-иммуности, к могут также наводить тень на плетень.
+помогает - торакоцентез
+
+                ======================
+                diff ds acute dispnea 
+                ======================
+пирамида - основание лёгочные проблемы >> серд >> метабол
+-- cardio-pulm: HF, pneumonia, PE 
+-- neuro: мышечная слабость дыхательных мышц 
+-- метабол
+-- ЦНС (аспирин tox и другие редкости)
+
+------------ CC and PMH -------------------------------
+M 74 с выраженным СУХИМ кашлем и усиливающуюся одышку в последние 2 нед;
+кашель иногда заканчивается рвотой
+
+До этого считал себя здоровым, вегетарианец и priest
+У поца нет лихорадки, потери веса, аппетит ОК 
+
+                    vitals 
+                    ======
+T g.b. HR 90; BP 140/90; SAT 96%
+LO: g.b. 
+pulm: trachea midden; right long - ничего не слышно. перкуссии не проводилась 
+                    Lab
+                    ===
+CBC: g.b. (exc MCV 96 (vit B12?))
+LDH 150; CRP high
+viruses: HIV neg 
+
+CT : mediastinal shift to left;
+massive pleural effusion right side; attenuation right upper lobe;
+
+Рассуждения:
+Учитывая быструю скорость развития симптомов, выбираем из пирамиды - pulm расстройства 
+СТ не подвёл и показал выпот. т.к. выпот односторонний 
+односторонний выпот        vs                      2х сторонний выпот 
+скорее эксудат                           скорее трассудат (печень - low albumin, HF )
+(pus, auto-immune, malignancy)
+
+pt - pleural fluid exam: gluc H; protein H, LDH (3xH)
+
+                  Management
+                  ===========
+AKT4 - isoniazid, rifampicin, Ethambutal and Pyrazinamide

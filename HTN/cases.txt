@@ -1,0 +1,30 @@
+                        случай 1
+                        ========
+                        Lower the number -> lose the brain
+                        
+M 55 HTN, severe headache,blurred vision, drowsy, vomiting
+перестал принимать таблетки неделю назад 
+vitals: BP 230/130; HR 96; SpO2 97; RR 20
+
+СТ - скан нормальный, confusion && papilledema 
+Ds: HTN && encephalopathy
+Q: тут уже не просто гипертензия, но и emergency. как быстро снижать BP? 
+Отв:
+Бойся скорости: можешь получить нарушение авто-регуляции церебрального кровообращения 
+Если начнёшь агрессивно снижать с sudden drop BP, то получишь ишемию с её осложнениями: 
+-- слепота
+-- инсульт 
+-- острое нарушение функции почек 
+
+-------------- management ----------------------------
+titrable meds i.v + arterial line + ICU: 
+-- Nicardipine 
+-- Labetalol 
+-- Clevidipine
+------------- goals ----------------------------------
+-- 1st Hour: lower MAP down max 25% 
+-- Next 2-6 hours: 160/100 
+-- Than: нормализуй за 24 - 48 часов 
+
+
+
