@@ -19,18 +19,19 @@ ABCD  (см ниже)
 1. Ессно первым делом ABCD (intubation if needed)
 2. protect airways 
 3. gluc check 
-4. benzo's 
+4. benzo's (мидазолам особенно при статусе )
 
 Подходим и засекаем время в минутах 
 ABCD 
 - воротничок
 - под голову шарф 
 - перевернуть на левый бок 
-- надеть маску с кислородом (закрепи тегадермом)
+- надеть маску с кислородом (закрепи тегадермом) - 10-15 liters/min 
+  non-rebreathing / kapbeademing
 
 --------------------- мед помощь ---------
 - проверка глюкозы 
-- intranasal/i.m мидазолам ИЛИ i.v lorazepam (max 4 mg, 0.1mg/kg)
+- intranasal/i.m/i.v мидазолам ИЛИ i.v lorazepam (max 4 mg, 0.1mg/kg)
 - repeat once if still seizing (через 5-10  минут)
 - во вторую вену: i.v. levetiracetam OR i.v sodium valproate (or phenitoin/fos-phenitoin)
 - 
@@ -42,15 +43,41 @@ ABCD
 let op: доза должна быть высокой, из-за неадекватно низко могут быть проблемы (check)
 If нет в\в доступа, начни с в\м мидазолама.
 
--- Midazolam: 10 mg IM -> Quick on, quick off (Onset: 1-2 min, Duration: 30 min)
+-- Midazolam: 5 mg/ml (vials 1 ml, vial 100 ml)
+            first dose: 10 mg IM;
+            Меньше всех(бензо) вызывает тромбофлебит
+            Очень быстро эффект, быстро заканчивается 
+            (Старт: 1-2 min, Продолжительность: 30 min)
+            см детали в разделе ~/meds/EM/CNS/neuro/Midazolam.txt
                
--- Diazepam:  i.v. 0.15-0.2mg/kg, max 10 mg -> Quick on, medium off (Onset: 1-2 min, Duration: 1 hr)
-              adult: 10 mg i.v. slowely; повторить при необходимости через 5 минут
+-- Diazepam: 5 mg/ml  (vial 5 mg/ml)
+            дети:  i.v. 0.15-0.2mg/kg, max 10 mg 
+            adult: i.v. 10 mg  slowely; 
+            Быстрое начало, средне-быстро отработка 
+            (Старт: 1-2 min, Продолжительность: 1 час)
+            повторить при необходимости через 5 минут
 
--- Lorazepam: i.v. 0.1 mg/kg (max 4 mg) repeat once -> Medium on, 
-                                                       long off 
-                                                      (Onset: 5-10 min, Duration: 2-6 hrs)
-              
+-- Lorazepam: 4 mg/ml (vial 1 ml)
+            i.v. 0.1 mg/kg (max 4 mg) repeat once 
+            Средний старт, долго играющий 
+            (Старт: 5-10 min, Продолжительность: 2-6 часа)
+
+---------------------- Details в бензо ----------------------------------------
+-- Midazolam (Versed / Dormicum) препарат первого выбора: 
+   -- очень быстро начинает действовать
+   -- подходит для: назального (spray), oromucosal, в\м и в\в введения
+   -- спрей: 5 mg в каждую ноздрю, повторить (огромная стоимость спрея - 260 евро!)
+   -- на слизистую рта: 10 mg в каждую ноздрю, повторить
+-- Диаземам (Valium 5mg/ml, ректально - Stesolid 2mg/ml)     
+   -- чуть мнее быстро, чем мидазолам, но близко к нему по началу действия
+   -- НЕ подходит для: назального
+   -- Есть формы для в\м, в\в и rectal (5 - 10 mg; age dependant)             
+
+-- Lorazepam (Ativan) 4 mg/ml ampule 1 ml 
+   -- adults: i.v. 4 mg z.n. 10-15 min; slowely; max speed = 2mg/min   
+   -- медленнее, чем мидазолам и Диаземам по началу действия (через 15 мин)
+   -- НЕ подходит для: назального
+   -- ТОЛЬКО для в\м и в\в введения            
 
 --------------- second choice - if epi goes on > 20 min -------------------------
 check - только после 20 min продолжающихся судорг начни анти-эпи
